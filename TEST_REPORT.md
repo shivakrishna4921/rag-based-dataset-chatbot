@@ -7,7 +7,7 @@ Provider: groq | Model: default
 | # | Type | Question | Expected | Actual answer | Top retrieved record | Grounded correctly? |
 |---|---|---|---|---|---|---|
 | 1 | factual | What is the annual tuition fee for B.Tech? | 1,20,000 | The annual tuition fee for B.Tech is Rs 1,20,000 per year. | What is the annual tuition fee for B.Tech? (0.72) | PASS |
-| 2 | factual | What is the minimum attendance requirement? | 75 | Students must maintain at least 75 percent attendance in each subject. | What is the minimum attendance requirement? (0.66) | PASS |
+| 2 | factual | What is the minimum attendance requirement? | 75 | Students must maintain at least 75 percent attendance in each subject to be eligible for semester examinations. | What is the minimum attendance requirement? (0.66) | PASS |
 | 3 | factual | What are the library timings? | 8:00 AM + 8:00 PM | The library is open from 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 2:00 PM on Saturdays; it is closed on Sundays. | What are the library timings? (0.65) | PASS |
 | 4 | factual | What is the hostel fee for a double sharing room? | 60,000 | The hostel fee for a double sharing room is Rs 60,000 per year. | What is the hostel fee? (0.82) | PASS |
 | 5 | factual | Which companies visit for campus recruitment? | TCS + Infosys | Companies including TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini and several startups visit for campus recruitment. | Which companies visit for campus recruitment? (0.83) | PASS |
