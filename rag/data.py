@@ -11,15 +11,20 @@ def load_dataset(path) -> pd.DataFrame:
     else:
         df = pd.read_csv(path)
     df.columns = [c.strip().lower() for c in df.columns]
+    missing = [c for c in ("question", "answer") if c not in df.columns]
+    if missing:
+        raise ValueError(f"Dataset is missing required column(s): {', '.join(missing)}.")
     df = df.dropna(how="all")
     text_cols = [c for c in df.columns if df[c].dtype == object or str(df[c].dtype).startswith("str")]
     for c in text_cols:
         df[c] = df[c].astype("string").str.strip()
     # records without a question or an answer are not useful for retrieval
-    required = [c for c in ("question", "answer") if c in df.columns]
+    required = ["question", "answer"]
     df = df.dropna(subset=required)
     df = df[(df[required] != "").all(axis=1)]
     df = df.drop_duplicates(subset=required).reset_index(drop=True)
+    if df.empty:
+        raise ValueError("Dataset has no rows with a non-empty question and answer.")
     return df
 
 

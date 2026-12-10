@@ -1,5 +1,8 @@
 """Streamlit chat UI.  Run:  streamlit run app.py"""
+import hashlib
 import os
+from pathlib import Path
+
 import streamlit as st
 from rag.pipeline import RAGChatbot
 
@@ -23,16 +26,31 @@ with st.sidebar:
 
 
 @st.cache_resource(show_spinner="Building vector index...")
-def get_bot(path):
-    return RAGChatbot(path)
+def get_bot(content_hash, _path):
+    return RAGChatbot(_path)
 
 
 path = "data/college_faq.csv"
 if up is not None:
-    path = os.path.join("data", "uploaded_" + up.name)
+    content = up.getvalue()
+    content_hash = hashlib.sha256(content).hexdigest()
+    extension = Path(up.name).suffix.lower()
+    if extension not in {".csv", ".json"}:
+        st.error("Upload a CSV or JSON dataset.")
+        st.stop()
+    path = os.path.join("data", "uploads", f"{content_hash}{extension}")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "wb") as f:
-        f.write(up.getbuffer())
-bot = get_bot(path)
+        f.write(content)
+else:
+    with open(path, "rb") as f:
+        content_hash = hashlib.sha256(f.read()).hexdigest()
+
+try:
+    bot = get_bot(content_hash, path)
+except ValueError as e:
+    st.error(str(e))
+    st.stop()
 st.sidebar.write(f"Records indexed: **{len(bot.docs)}**")
 
 st.session_state.setdefault("history", [])
@@ -51,9 +69,15 @@ if q := st.chat_input("Ask a question about the college..."):
     with st.chat_message("assistant"):
         try:
             res = bot.ask(q, k=k, provider=provider, model=model)
+            st.write(res["answer"])
         except Exception as e:
-            res = {"answer": f"LLM error: {e}", "sources": []}
-        st.write(res["answer"])
+            res = {
+                "answer": "Something went wrong while generating the answer. Check your API key and model name.",
+                "sources": [],
+            }
+            st.error(res["answer"])
+            with st.expander("Details"):
+                st.text(str(e))
         if show_sources and res["sources"]:
             with st.expander("Sources"):
                 for s in res["sources"]:
