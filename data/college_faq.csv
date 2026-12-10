@@ -1,0 +1,50 @@
+id,category,question,answer
+1,Admissions,What is the eligibility for B.Tech admission?,Candidates must have passed 10+2 with Physics and Mathematics as compulsory subjects and at least 60% aggregate marks. A valid JEE Main or state CET score is required.
+2,Admissions,What is the eligibility for MCA admission?,Candidates must hold a BCA or Bachelor's degree with Mathematics at 10+2 or graduation level and at least 55% aggregate marks. A valid NIMCET or state MCA entrance score is required.
+3,Admissions,What is the last date to apply for admission?,The last date to submit the online admission application for the 2027 intake is 30 June 2027.
+4,Admissions,What documents are required for admission?,"Applicants must submit 10th and 12th marksheets, entrance exam scorecard, transfer certificate, migration certificate, 6 passport size photographs, and a government photo ID."
+5,Admissions,What is the application fee?,The online application fee is Rs 1000 for general category candidates and Rs 500 for SC/ST candidates.
+6,Admissions,Is there a management quota?,Yes. 15 percent of seats are reserved under the management quota and are filled based on merit and an interview.
+7,Fees,What is the annual tuition fee for B.Tech?,"The annual tuition fee for B.Tech is Rs 1,20,000 per year."
+8,Fees,What is the annual tuition fee for MCA?,"The annual tuition fee for MCA is Rs 90,000 per year."
+9,Fees,Can fees be paid in installments?,Yes. The annual fee can be paid in two equal installments: the first at admission and the second before 15 January.
+10,Fees,What is the late fee penalty?,A late fee of Rs 100 per day is charged after the due date up to a maximum of Rs 2000.
+11,Fees,What is the refund policy on withdrawal?,Full fee refund is given if a student withdraws 15 days before the session starts. 50 percent is refunded within 15 days after the session starts. No refund is given after 30 days.
+12,Scholarships,What scholarships are available?,"The college offers a Merit Scholarship, a Sports Scholarship, and a Need-Based Financial Aid scheme. Government scholarships for SC/ST/OBC students are also facilitated."
+13,Scholarships,Who is eligible for the merit scholarship?,Students who score above 90 percent in 12th grade or rank in the top 1000 in JEE Main receive a 50 percent tuition waiver.
+14,Scholarships,How do I apply for need-based financial aid?,Submit the financial aid form with family income proof to the Accounts Office within 30 days of admission. Families earning under Rs 3 lakh per year are eligible.
+15,Hostel,Does the college provide hostel facilities?,"Yes. Separate hostels are available for boys and girls with Wi-Fi, a mess, laundry, and 24x7 security."
+16,Hostel,What is the hostel fee?,"Hostel fee is Rs 60,000 per year for a double sharing room and Rs 80,000 per year for a single room, including mess charges."
+17,Hostel,What are the hostel entry timings?,Students must return to the hostel by 9:00 PM. Late entry requires prior written permission from the warden.
+18,Hostel,Are visitors allowed in the hostel?,Parents and guardians may visit between 10 AM and 5 PM on weekends with a registered visitor pass. Other visitors are not permitted.
+19,Academics,What is the minimum attendance requirement?,Students must maintain at least 75 percent attendance in each subject to be eligible to appear in semester examinations.
+20,Academics,How many semesters are there in B.Tech?,B.Tech is a four year programme with 8 semesters.
+21,Academics,What is the grading system?,The college follows a 10 point CGPA system. A minimum CGPA of 5.0 is required to pass each semester.
+22,Academics,What is the passing marks in a subject?,Students need at least 40 percent marks overall and 35 percent in the end semester exam to pass a subject.
+23,Academics,Is there a backlog or re-exam policy?,Yes. Students can appear for a supplementary exam for failed subjects within the next semester by paying Rs 500 per subject.
+24,Academics,What is the academic calendar?,The odd semester runs from July to December and the even semester runs from January to May.
+25,Library,What are the library timings?,The library is open from 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 2:00 PM on Saturdays. It is closed on Sundays.
+26,Library,How many books can a student borrow?,Undergraduate students can borrow 3 books for 14 days. Postgraduate students can borrow 5 books for 21 days.
+27,Library,What is the fine for late book return?,The fine is Rs 5 per day per book for late returns.
+28,Library,Does the library have digital resources?,"Yes. Students have free access to IEEE Xplore, NPTEL, Springer and a digital library through the campus network and VPN."
+29,Placements,What is the placement record?,The college had a placement rate of 88 percent in 2026 with an average package of Rs 5.2 LPA and a highest package of Rs 24 LPA.
+30,Placements,Which companies visit for campus recruitment?,"Companies including TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini and several startups visit for campus placements."
+31,Placements,Is placement training provided?,"Yes. The Training and Placement Cell provides aptitude, coding, communication and mock interview training from the fifth semester."
+32,Placements,Is an internship mandatory?,Yes. B.Tech students must complete a mandatory 6 week internship after the sixth semester and MCA students a 3 month internship in the final semester.
+33,Campus,What sports facilities are available?,"The campus has a cricket ground, football field, basketball and volleyball courts, a badminton hall, a gym and a swimming pool."
+34,Campus,Are there student clubs?,"Yes. Clubs include the Coding Club, Robotics Club, Cultural Club, Photography Club, Literary Club and Entrepreneurship Cell."
+35,Campus,Is there a college bus facility?,"Yes. College buses run on 12 routes across the city. The annual bus fee is Rs 25,000 depending on the route."
+36,Campus,What are the cafeteria timings?,The cafeteria is open from 8:00 AM to 6:00 PM on all working days.
+37,Campus,Is Wi-Fi available on campus?,"Yes. High speed Wi-Fi is available in all academic blocks, the library and hostels."
+38,Campus,Is there a medical facility on campus?,"Yes. A health centre with a doctor and nurse is open from 9:00 AM to 5:00 PM, and an ambulance is available 24x7."
+39,Examinations,How can I check my exam results?,Results are published on the college student portal. Log in with your enrollment number and password to view them.
+40,Examinations,How do I apply for re-evaluation?,Apply through the student portal within 7 days of result declaration by paying Rs 800 per subject.
+41,Examinations,What is the exam hall ticket policy?,Hall tickets are available on the student portal 7 days before the exams. Students must carry the hall ticket and college ID card.
+42,Contact,How can I contact the admission office?,You can email admissions@sunrisecollege.edu or call 080-1234-5678 between 10 AM and 5 PM Monday to Saturday.
+43,Contact,Where is the college located?,"Sunrise Institute of Technology is located on Whitefield Main Road, Bangalore, Karnataka 560066."
+44,Contact,What are the office working hours?,The administrative offices are open from 9:30 AM to 4:30 PM Monday to Friday and 9:30 AM to 1:00 PM on Saturday.
+44,Contact,What are the office working hours?,The administrative offices are open from 9:30 AM to 4:30 PM Monday to Friday and 9:30 AM to 1:00 PM on Saturday.
+45,Rules,What is the dress code?,Students must wear the college uniform on Monday to Thursday. Casual formal clothing is allowed on Friday and Saturday.
+46,Rules,Are mobile phones allowed in class?,Mobile phones must be kept on silent mode and may not be used during lectures or labs without faculty permission.
+47,Rules,What is the anti-ragging policy?,The college has a zero tolerance anti-ragging policy. Violations lead to suspension or expulsion and a police complaint. The helpline is 1800-180-5522.
+48,Campus,Is parking available for students?,
